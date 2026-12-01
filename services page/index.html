@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services - Auto Parts</title>
+<style>
+  :root{
+    --bg:#0a0a0a;
+    --card-bg:#141414;
+    --card-border:#262626;
+    --red:#e11d1d;
+    --white:#f5f5f5;
+    --grey:#a3a3a3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:var(--white);
+    padding:60px 40px;
+  }
+  .header{
+    text-align:center;
+    margin-bottom:40px;
+  }
+  .eyebrow{
+    color:var(--red);
+    font-weight:700;
+    letter-spacing:2px;
+    font-size:14px;
+    margin-bottom:8px;
+  }
+  .header h1{
+    font-size:42px;
+    font-weight:800;
+    letter-spacing:1px;
+  }
+  .header h1 span{
+    color:var(--red);
+  }
+  .divider-row{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+    margin:14px 0;
+  }
+  .divider-row .line{
+    height:2px;
+    width:80px;
+    background:linear-gradient(to right, transparent, var(--grey), transparent);
+  }
+  .divider-row .diamond{
+    width:8px;height:8px;
+    background:var(--red);
+    transform:rotate(45deg);
+  }
+  .subtext{
+    color:var(--grey);
+    font-size:15px;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:20px;
+    max-width:1500px;
+    margin:0 auto;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border:1px solid var(--card-border);
+    border-radius:10px;
+    overflow:hidden;
+    aspect-ratio: 3 / 2;
+  }
+  .card img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    display:block;
+  }
+
+  /* Expert service / contact card (8th) */
+  .contact-btn{
+    position:absolute;
+    left:22px;
+    bottom:24px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--red);
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+    font-size:14px;
+    padding:12px 22px;
+    border-radius:6px;
+    transition:background 0.2s ease, transform 0.2s ease;
+  }
+  .contact-btn:hover{
+    background:#c11313;
+    transform:translateX(3px);
+  }
+
+  /* Bottom features strip */
+  .features{
+    max-width:1500px;
+    margin:40px auto 0;
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:20px;
+    border-top:1px solid var(--card-border);
+    padding-top:30px;
+  }
+  .feature{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+  }
+  .feature .f-icon{
+    width:30px;
+    height:30px;
+    flex-shrink:0;
+    color:var(--red);
+  }
+  .feature .f-icon svg{
+    width:100%;height:100%;
+    stroke:var(--red);
+    fill:none;
+  }
+  .feature h4{
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:4px;
+  }
+  .feature p{
+    font-size:12px;
+    color:var(--grey);
+    line-height:1.4;
+  }
+
+  @media (max-width:1100px){
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .features{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:600px){
+    .grid{grid-template-columns:1fr;}
+    .features{grid-template-columns:1fr;}
+    .header h1{font-size:30px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="eyebrow">WHAT WE DO</div>
+    <h1>OUR <span>SERVICES</span></h1>
+    <div class="divider-row">
+      <div class="line"></div>
+      <div class="diamond"></div>
+      <div class="line"></div>
+    </div>
+    <div class="subtext">Complete Solutions for Your Vehicle – Parts, Service &amp; Support All in One Place.</div>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="one.png" alt="Electrical Parts">
+    </div>
+
+    <div class="card">
+      <img src="two.png" alt="Suspension & Steering Parts">
+    </div>
+
+    <div class="card">
+      <img src="three.png" alt="Brake System Parts">
+    </div>
+
+    <div class="card">
+      <img src="four.png" alt="Body & Chassis Parts">
+    </div>
+
+    <div class="card">
+      <img src="five.png" alt="Engine Parts">
+    </div>
+
+    <div class="card">
+      <img src="six.png" alt="AC & Cooling Parts">
+    </div>
+
+    <div class="card">
+      <img src="seven.png" alt="Transmission & Drivetrain Parts">
+    </div>
+
+    <div class="card">
+      <img src="eight.png" alt="Expert Service">
+      <a class="contact-btn" href="https://wa.me/918754334359" target="_blank" rel="noopener noreferrer">
+        CONTACT US
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <div class="f-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div><h4>GENUINE QUALITY</h4><p>100% genuine used spare parts.</p></div>
+    </div>
+    <div class="feature">
+      <div class="f-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.59 3.17L4 3a1 1 0 0 0-1 1l.17 5.59a2 2 0 0 0 .66 1.41l9.58 9.59a2 2 0 0 0 2.83 0l4.35-4.35a2 2 0 0 0 0-2.83z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+      <div><h4>BEST PRICE GUARANTEE</h4><p>Affordable prices on all kinds of spare parts.</p></div>
+    </div>
+    <div class="feature">
+      <div class="f-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="7" width="15" height="11"/><path d="M16 10h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="1.5"/><circle cx="18.5" cy="18.5" r="1.5"/></svg></div>
+      <div><h4>FAST &amp; RELIABLE DELIVERY</h4><p>Quick delivery service for your required parts.</p></div>
+    </div>
+    <div class="feature">
+      <div class="f-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 0 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 0 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 0 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 0 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg></div>
+      <div><h4>WIDE RANGE OF PARTS</h4><p>All kinds of diesel &amp; petrol spares available.</p></div>
+    </div>
+    <div class="feature">
+      <div class="f-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-8h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-8H3z"/></svg></div>
+      <div><h4>CUSTOMER SUPPORT</h4><p>We are always ready to help you.</p></div>
+    </div>
+  </div>
+
+</body>
+</html>
